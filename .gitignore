@@ -1,0 +1,5 @@
+# cert-cycle-tsv (soren-r-klein) local ignores
+.env
+data/
+.env.local
+tmp/
