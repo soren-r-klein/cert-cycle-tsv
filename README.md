@@ -1,0 +1,1 @@
+Inspects a TLS cert file path alongside local battery cycle counters, printing TSV columns to stdout with strict sysexits error codes.
